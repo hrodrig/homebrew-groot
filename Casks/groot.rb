@@ -7,25 +7,25 @@ cask "groot" do
     `groot --print-sample-config > ~/.config/groot/groot.yml`.
   EOS
 
-  version "1.3.6"
+  version "1.3.7"
 
   on_macos do
     on_arm do
-      sha256 "1b28c5d658210a911bc90a89f2f3a7ab3f8a5b5abca084c78caf777eae72287d"
+      sha256 "800599e677c3fa2d48d972a212d969be8501130dda8ec091ae76cacd4ea297d7"
       url "https://github.com/hrodrig/groot/releases/download/v#{version}/groot_v#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "cec07f384c0064c7a059c0ed7b61aa0f9509d9ce33b8dd9ac81fc6e5fdab073a"
+      sha256 "3c4bc38cbe1425c9cb76abe812907251ff5380422712772352ad28ca2179d3c9"
       url "https://github.com/hrodrig/groot/releases/download/v#{version}/groot_v#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "2434806e193c6f6734b166b73dcb9a2088da14798e430fea3f3dc698a962a827"
+      sha256 "7af8f5173f8204bec99076a4579f6dcdbe00865f967801514306fa07d0bc8f98"
       url "https://github.com/hrodrig/groot/releases/download/v#{version}/groot_v#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d010a53f96362a48ef5037b116f08a63b4d3fd6c1633443cecd46d0d0e4522d5"
+      sha256 "e848b78c77fb117b96ea48cccedb1d4a74f41ce8db4ab16ab1ca9af7ce66d125"
       url "https://github.com/hrodrig/groot/releases/download/v#{version}/groot_v#{version}_linux_amd64.tar.gz"
     end
   end
